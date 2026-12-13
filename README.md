@@ -49,7 +49,14 @@ Tingkat risiko pada data uji: tinggi 300 orang (92% burnout), sedang 239 orang (
 3. Buka `Kelompok_4_Notebook_DataMining.ipynb` di Jupyter Notebook atau JupyterLab, lalu pilih **Run All Cells** (dari atas ke bawah).
 4. Notebook akan membuat folder `figs/`, berkas `results.json`, dan model `model_burnout_logreg.joblib`.
 
-Versi yang dipakai saat analisis: Python 3.12, scikit-learn 1.9.1, pandas 3.0.6, matplotlib 3.11.2. Versi lain dapat menggeser angka pada desimal ketiga.
+Notebook sudah diuji di dua lingkungan dan menghasilkan angka yang sama:
+
+| Lingkungan | Python | scikit-learn | pandas |
+|---|---|---|---|
+| Penyusunan awal | 3.12 | 1.9.1 | 3.0.6 |
+| Dijalankan ulang oleh anggota kelompok (13 Desember 2026) | 3.13.9 (Anaconda) | 1.8.0 | 3.0.1 |
+
+Versi lain dapat menggeser angka pada desimal ketiga. Model `.joblib` sebaiknya dimuat dengan versi scikit-learn yang sama dengan saat dibuat; bila ragu, jalankan ulang notebook untuk membuat model baru.
 
 ## Contoh penggunaan model
 Setelah notebook dijalankan, model tersimpan di `model_burnout_logreg.joblib` dan dapat dipakai untuk memberi skor risiko burnout pada data baru. Kolom masukan harus sama dengan di bawah ini (`uses_sleep_app` berisi 0 atau 1).
@@ -123,13 +130,4 @@ cross_validate(model, XB.loc[idx_tr], y.loc[idx_tr], cv=cv,
 | Rifka Novira Azzahra | Data engineer dan analis evaluasi (P2 + P4) | BAB III, BAB IV 4.3–4.4, BAB V 5.5, eksplorasi data dan uji akhir |
 | Firnanda Rizki Pratama. Mt | Pemodel (P3) | BAB II 2.3, BAB IV 4.1–4.2 dan 4.5, pelatihan dan validasi model |
 
-Bagian yang dikerjakan bersama: BAB II 2.1–2.2 dan 2.5, BAB VI 6.1, refleksi individu, dan presentasi. Riwayat commit di repositori ini menunjukkan kontribusi masing-masing anggota.
-
-## Keterbatasan
-- Data sintetis, sehingga hubungan antaratribut mencerminkan cara data dibangkitkan.
-- Label burnout identik dengan `stress_level ≥ 7`, sehingga stres dan kecemasan dikeluarkan dari skenario utama.
-- Kualitas tidur hanya diwakili durasi tidur dan pemakaian aplikasi tidur.
-- Model tidak boleh dipakai untuk diagnosis, sanksi, atau keputusan akademik.
-
-## Lisensi
-Dataset: CC0 (Public Domain). Kode dan laporan: untuk keperluan akademik Tugas Besar Data Mining.
+Bagian yang dikerjakan bersama: BAB II 2.1–2.2 dan 2.5, BAB VI 6.1, refleksi individu, dan presentasi.
