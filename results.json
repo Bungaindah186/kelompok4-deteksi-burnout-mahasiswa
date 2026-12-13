@@ -1,0 +1,1094 @@
+{
+ "versi": {
+  "python_sklearn": "1.8.0",
+  "pandas": "3.0.1"
+ },
+ "ukuran": {
+  "baris": 3000,
+  "kolom": 15,
+  "hilang": 0,
+  "duplikat": 0
+ },
+ "deskriptif": [
+  {
+   "atribut": "age",
+   "mean": 19.44,
+   "std": 2.92,
+   "min": 14.0,
+   "median": 19.0,
+   "max": 29.0
+  },
+  {
+   "atribut": "avg_sleep_hours",
+   "mean": 7.41,
+   "std": 0.97,
+   "min": 4.4,
+   "median": 7.4,
+   "max": 10.9
+  },
+  {
+   "atribut": "screen_time_hours",
+   "mean": 6.49,
+   "std": 2.17,
+   "min": 1.0,
+   "median": 6.5,
+   "max": 13.6
+  },
+  {
+   "atribut": "social_media_hours",
+   "mean": 3.58,
+   "std": 1.56,
+   "min": 0.0,
+   "median": 3.6,
+   "max": 9.0
+  },
+  {
+   "atribut": "study_hours_per_day",
+   "mean": 3.24,
+   "std": 1.41,
+   "min": 0.0,
+   "median": 3.2,
+   "max": 8.7
+  },
+  {
+   "atribut": "exercise_hours_per_week",
+   "mean": 3.54,
+   "std": 2.34,
+   "min": 0.0,
+   "median": 3.4,
+   "max": 11.3
+  },
+  {
+   "atribut": "caffeine_drinks_per_day",
+   "mean": 1.78,
+   "std": 1.34,
+   "min": 0.0,
+   "median": 2.0,
+   "max": 8.0
+  },
+  {
+   "atribut": "stress_level",
+   "mean": 7.22,
+   "std": 1.57,
+   "min": 1.0,
+   "median": 7.0,
+   "max": 10.0
+  },
+  {
+   "atribut": "anxiety_score",
+   "mean": 7.15,
+   "std": 1.99,
+   "min": 1.0,
+   "median": 7.0,
+   "max": 10.0
+  },
+  {
+   "atribut": "gpa",
+   "mean": 3.24,
+   "std": 0.38,
+   "min": 1.97,
+   "median": 3.24,
+   "max": 4.0
+  }
+ ],
+ "kategorikal": {
+  "gender": {
+   "Female": 1410,
+   "Male": 1406,
+   "Non-binary": 110,
+   "Prefer not to say": 74
+  },
+  "education_level": {
+   "Undergraduate": 1681,
+   "High School": 889,
+   "Graduate": 430
+  },
+  "uses_sleep_app": {
+   "False": 1972,
+   "True": 1028
+  }
+ },
+ "kelas": {
+  "burnout": 2039,
+  "tidak": 961,
+  "persen_burnout": 68.0
+ },
+ "median_kelas": {
+  "False": {
+   "avg_sleep_hours": 8.0,
+   "screen_time_hours": 5.2,
+   "social_media_hours": 2.8,
+   "exercise_hours_per_week": 4.4
+  },
+  "True": {
+   "avg_sleep_hours": 7.2,
+   "screen_time_hours": 7.1,
+   "social_media_hours": 3.9,
+   "exercise_hours_per_week": 3.0
+  }
+ },
+ "korelasi": {
+  "gpa": -0.444,
+  "avg_sleep_hours": -0.386,
+  "exercise_hours_per_week": -0.242,
+  "caffeine_drinks_per_day": -0.021,
+  "study_hours_per_day": -0.017,
+  "age": 0.008,
+  "uses_sleep_app": 0.008,
+  "social_media_hours": 0.307,
+  "screen_time_hours": 0.408,
+  "anxiety_score": 0.608,
+  "stress_level": 0.795
+ },
+ "burnout_per_kelompok": {
+  "gender": {
+   "Female": {
+    "n": 1410,
+    "persen": 67.9
+   },
+   "Male": {
+    "n": 1406,
+    "persen": 67.8
+   },
+   "Non-binary": {
+    "n": 110,
+    "persen": 69.1
+   },
+   "Prefer not to say": {
+    "n": 74,
+    "persen": 70.3
+   }
+  },
+  "pendidikan": {
+   "Graduate": {
+    "n": 430,
+    "persen": 65.8
+   },
+   "High School": {
+    "n": 889,
+    "persen": 65.5
+   },
+   "Undergraduate": {
+    "n": 1681,
+    "persen": 69.8
+   }
+  },
+  "aplikasi_tidur": {
+   "False": {
+    "n": 1972,
+    "persen": 67.7
+   },
+   "True": {
+    "n": 1028,
+    "persen": 68.5
+   }
+  }
+ },
+ "anomali1": {
+  "cocok": 3000,
+  "total": 3000,
+  "tidak_cocok": 0,
+  "burnout_stres_1_6": 0.0,
+  "burnout_stres_7_10": 1.0,
+  "n_stres_1_6": 961,
+  "n_stres_7_10": 2039
+ },
+ "anomali2": {
+  "hs_usia_ge19": 534,
+  "hs_total": 889,
+  "hs_usia_maks": 29,
+  "grad_usia_le18": 172,
+  "grad_total": 430,
+  "grad_usia_min": 14,
+  "usia_le17": 777,
+  "sosmed_gt_layar": 42,
+  "gpa_4": 90,
+  "stres_10": 239,
+  "cemas_10": 449,
+  "tidur_ge10": 16,
+  "tidur_lt5": 14,
+  "jam_gt24": 1
+ },
+ "split": {
+  "latih": 2250,
+  "uji": 750,
+  "burnout_latih": 1529,
+  "burnout_uji": 510
+ },
+ "v0_B": {
+  "Baseline (kelas mayoritas)": {
+   "accuracy": [
+    0.6796,
+    0.0009
+   ],
+   "precision": [
+    0.6796,
+    0.0009
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    0.8092,
+    0.0006
+   ],
+   "roc_auc": [
+    0.5,
+    0.0
+   ]
+  },
+  "Decision Tree": {
+   "accuracy": [
+    0.6867,
+    0.0102
+   ],
+   "precision": [
+    0.7764,
+    0.0118
+   ],
+   "recall": [
+    0.7574,
+    0.0168
+   ],
+   "f1": [
+    0.7666,
+    0.0082
+   ],
+   "roc_auc": [
+    0.647,
+    0.0154
+   ]
+  },
+  "Naive Bayes": {
+   "accuracy": [
+    0.7618,
+    0.0105
+   ],
+   "precision": [
+    0.8359,
+    0.0077
+   ],
+   "recall": [
+    0.8084,
+    0.0206
+   ],
+   "f1": [
+    0.8217,
+    0.0099
+   ],
+   "roc_auc": [
+    0.8218,
+    0.0142
+   ]
+  },
+  "k-NN": {
+   "accuracy": [
+    0.7373,
+    0.0191
+   ],
+   "precision": [
+    0.779,
+    0.02
+   ],
+   "recall": [
+    0.8574,
+    0.0077
+   ],
+   "f1": [
+    0.8162,
+    0.0111
+   ],
+   "roc_auc": [
+    0.7506,
+    0.0197
+   ]
+  }
+ },
+ "params_tuned": {
+  "Decision Tree": {
+   "max_depth": 4,
+   "min_samples_leaf": 60
+  },
+  "k-NN": {
+   "n_neighbors": 51
+  }
+ },
+ "v1_B": {
+  "Baseline (kelas mayoritas)": {
+   "accuracy": [
+    0.6796,
+    0.0009
+   ],
+   "precision": [
+    0.6796,
+    0.0009
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    0.8092,
+    0.0006
+   ],
+   "roc_auc": [
+    0.5,
+    0.0
+   ]
+  },
+  "Decision Tree": {
+   "accuracy": [
+    0.7636,
+    0.0098
+   ],
+   "precision": [
+    0.801,
+    0.0051
+   ],
+   "recall": [
+    0.8679,
+    0.0275
+   ],
+   "f1": [
+    0.8328,
+    0.0101
+   ],
+   "roc_auc": [
+    0.8052,
+    0.0237
+   ]
+  },
+  "Naive Bayes": {
+   "accuracy": [
+    0.7618,
+    0.0105
+   ],
+   "precision": [
+    0.8359,
+    0.0077
+   ],
+   "recall": [
+    0.8084,
+    0.0206
+   ],
+   "f1": [
+    0.8217,
+    0.0099
+   ],
+   "roc_auc": [
+    0.8218,
+    0.0142
+   ]
+  },
+  "k-NN": {
+   "accuracy": [
+    0.7671,
+    0.0162
+   ],
+   "precision": [
+    0.7735,
+    0.0075
+   ],
+   "recall": [
+    0.9293,
+    0.0208
+   ],
+   "f1": [
+    0.8442,
+    0.0121
+   ],
+   "roc_auc": [
+    0.8213,
+    0.0133
+   ]
+  }
+ },
+ "v2_B": {
+  "Baseline (kelas mayoritas)": {
+   "accuracy": [
+    0.6796,
+    0.0009
+   ],
+   "precision": [
+    0.6796,
+    0.0009
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    0.8092,
+    0.0006
+   ],
+   "roc_auc": [
+    0.5,
+    0.0
+   ]
+  },
+  "Decision Tree": {
+   "accuracy": [
+    0.7636,
+    0.0098
+   ],
+   "precision": [
+    0.801,
+    0.0051
+   ],
+   "recall": [
+    0.8679,
+    0.0275
+   ],
+   "f1": [
+    0.8328,
+    0.0101
+   ],
+   "roc_auc": [
+    0.8052,
+    0.0237
+   ]
+  },
+  "Naive Bayes": {
+   "accuracy": [
+    0.7618,
+    0.0105
+   ],
+   "precision": [
+    0.8359,
+    0.0077
+   ],
+   "recall": [
+    0.8084,
+    0.0206
+   ],
+   "f1": [
+    0.8217,
+    0.0099
+   ],
+   "roc_auc": [
+    0.8218,
+    0.0142
+   ]
+  },
+  "k-NN": {
+   "accuracy": [
+    0.7671,
+    0.0162
+   ],
+   "precision": [
+    0.7735,
+    0.0075
+   ],
+   "recall": [
+    0.9293,
+    0.0208
+   ],
+   "f1": [
+    0.8442,
+    0.0121
+   ],
+   "roc_auc": [
+    0.8213,
+    0.0133
+   ]
+  },
+  "Regresi Logistik": {
+   "accuracy": [
+    0.7831,
+    0.0118
+   ],
+   "precision": [
+    0.8104,
+    0.0087
+   ],
+   "recall": [
+    0.8888,
+    0.0143
+   ],
+   "f1": [
+    0.8478,
+    0.0087
+   ],
+   "roc_auc": [
+    0.8414,
+    0.0094
+   ]
+  }
+ },
+ "v2_A": {
+  "Baseline (kelas mayoritas)": {
+   "accuracy": [
+    0.6796,
+    0.0009
+   ],
+   "precision": [
+    0.6796,
+    0.0009
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    0.8092,
+    0.0006
+   ],
+   "roc_auc": [
+    0.5,
+    0.0
+   ]
+  },
+  "Decision Tree": {
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "precision": [
+    1.0,
+    0.0
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    1.0,
+    0.0
+   ],
+   "roc_auc": [
+    1.0,
+    0.0
+   ]
+  },
+  "Naive Bayes": {
+   "accuracy": [
+    0.9284,
+    0.0128
+   ],
+   "precision": [
+    0.9622,
+    0.0042
+   ],
+   "recall": [
+    0.9313,
+    0.0194
+   ],
+   "f1": [
+    0.9464,
+    0.0102
+   ],
+   "roc_auc": [
+    0.9835,
+    0.003
+   ]
+  },
+  "k-NN": {
+   "accuracy": [
+    0.9027,
+    0.009
+   ],
+   "precision": [
+    0.8897,
+    0.0129
+   ],
+   "recall": [
+    0.9784,
+    0.0111
+   ],
+   "f1": [
+    0.9318,
+    0.0059
+   ],
+   "roc_auc": [
+    0.9796,
+    0.0054
+   ]
+  },
+  "Regresi Logistik": {
+   "accuracy": [
+    1.0,
+    0.0
+   ],
+   "precision": [
+    1.0,
+    0.0
+   ],
+   "recall": [
+    1.0,
+    0.0
+   ],
+   "f1": [
+    1.0,
+    0.0
+   ],
+   "roc_auc": [
+    1.0,
+    0.0
+   ]
+  }
+ },
+ "model_terpilih": "Regresi Logistik",
+ "v3_noGPA": {
+  "Decision Tree": {
+   "accuracy": [
+    0.7484,
+    0.0166
+   ],
+   "precision": [
+    0.7744,
+    0.0043
+   ],
+   "recall": [
+    0.8888,
+    0.035
+   ],
+   "f1": [
+    0.8273,
+    0.0148
+   ],
+   "roc_auc": [
+    0.776,
+    0.0031
+   ]
+  },
+  "Naive Bayes": {
+   "accuracy": [
+    0.7431,
+    0.0161
+   ],
+   "precision": [
+    0.8107,
+    0.0107
+   ],
+   "recall": [
+    0.8116,
+    0.0265
+   ],
+   "f1": [
+    0.8109,
+    0.0141
+   ],
+   "roc_auc": [
+    0.7968,
+    0.0117
+   ]
+  },
+  "k-NN": {
+   "accuracy": [
+    0.7502,
+    0.003
+   ],
+   "precision": [
+    0.7575,
+    0.0069
+   ],
+   "recall": [
+    0.9307,
+    0.0148
+   ],
+   "f1": [
+    0.8351,
+    0.0027
+   ],
+   "roc_auc": [
+    0.7933,
+    0.0144
+   ]
+  },
+  "Regresi Logistik": {
+   "accuracy": [
+    0.7667,
+    0.0145
+   ],
+   "precision": [
+    0.7936,
+    0.0062
+   ],
+   "recall": [
+    0.8875,
+    0.0232
+   ],
+   "f1": [
+    0.8378,
+    0.0119
+   ],
+   "roc_auc": [
+    0.816,
+    0.0079
+   ]
+  }
+ },
+ "threshold_tabel": [
+  {
+   "threshold": 0.3,
+   "precision": 0.755,
+   "recall": 0.961,
+   "f1": 0.846,
+   "ditandai": 1945
+  },
+  {
+   "threshold": 0.35,
+   "precision": 0.772,
+   "recall": 0.954,
+   "f1": 0.853,
+   "ditandai": 1890
+  },
+  {
+   "threshold": 0.4,
+   "precision": 0.785,
+   "recall": 0.939,
+   "f1": 0.855,
+   "ditandai": 1827
+  },
+  {
+   "threshold": 0.45,
+   "precision": 0.796,
+   "recall": 0.913,
+   "f1": 0.85,
+   "ditandai": 1754
+  },
+  {
+   "threshold": 0.5,
+   "precision": 0.81,
+   "recall": 0.889,
+   "f1": 0.848,
+   "ditandai": 1677
+  },
+  {
+   "threshold": 0.55,
+   "precision": 0.825,
+   "recall": 0.854,
+   "f1": 0.839,
+   "ditandai": 1583
+  },
+  {
+   "threshold": 0.6,
+   "precision": 0.844,
+   "recall": 0.824,
+   "f1": 0.834,
+   "ditandai": 1493
+  },
+  {
+   "threshold": 0.65,
+   "precision": 0.862,
+   "recall": 0.782,
+   "f1": 0.82,
+   "ditandai": 1387
+  },
+  {
+   "threshold": 0.7,
+   "precision": 0.882,
+   "recall": 0.731,
+   "f1": 0.799,
+   "ditandai": 1267
+  },
+  {
+   "threshold": 0.75,
+   "precision": 0.895,
+   "recall": 0.674,
+   "f1": 0.769,
+   "ditandai": 1152
+  },
+  {
+   "threshold": 0.8,
+   "precision": 0.91,
+   "recall": 0.602,
+   "f1": 0.724,
+   "ditandai": 1011
+  },
+  {
+   "threshold": 0.85,
+   "precision": 0.933,
+   "recall": 0.511,
+   "f1": 0.66,
+   "ditandai": 837
+  },
+  {
+   "threshold": 0.9,
+   "precision": 0.959,
+   "recall": 0.387,
+   "f1": 0.551,
+   "ditandai": 616
+  }
+ ],
+ "threshold": {
+  "dipilih": 0.55,
+  "precision_oof_050": 0.81,
+  "recall_oof_050": 0.889,
+  "f1_oof_050": 0.848,
+  "precision_oof_dipilih": 0.825,
+  "recall_oof_dipilih": 0.854,
+  "f1_oof_dipilih": 0.839
+ },
+ "uji": {
+  "tn": 141,
+  "fp": 99,
+  "fn": 70,
+  "tp": 440,
+  "n": 750,
+  "accuracy": 0.7746666666666666,
+  "precision": 0.8163265306122449,
+  "recall": 0.8627450980392157,
+  "f1": 0.8388941849380362,
+  "roc_auc": 0.8307924836601308,
+  "ditandai": 539,
+  "positif": 510,
+  "baseline_accuracy": 0.68,
+  "baseline_precision": 0.68
+ },
+ "uji_ci": {
+  "accuracy": [
+   0.744,
+   0.808
+  ],
+  "precision": [
+   0.7823598022912047,
+   0.8489180517865219
+  ],
+  "recall": [
+   0.8345994208494208,
+   0.8945648253315324
+  ],
+  "f1": [
+   0.8148094780659622,
+   0.8641067185875425
+  ],
+  "roc_auc": [
+   0.7995235708270638,
+   0.8655372502795511
+  ]
+ },
+ "kriteria": {
+  "recall_target": 0.8,
+  "precision_target": 0.7,
+  "recall_ok": true,
+  "recall_titik_ok": true,
+  "precision_ok": true,
+  "precision_titik_ok": true
+ },
+ "error_means": {
+  "FN": {
+   "avg_sleep_hours": 8.12,
+   "screen_time_hours": 4.97,
+   "social_media_hours": 2.89,
+   "exercise_hours_per_week": 4.52,
+   "gpa": 3.55,
+   "stress_level": 7.4,
+   "anxiety_score": 7.47
+  },
+  "FP": {
+   "avg_sleep_hours": 7.43,
+   "screen_time_hours": 6.77,
+   "social_media_hours": 3.82,
+   "exercise_hours_per_week": 3.38,
+   "gpa": 3.27,
+   "stress_level": 5.65,
+   "anxiety_score": 5.51
+  },
+  "TN": {
+   "avg_sleep_hours": 8.33,
+   "screen_time_hours": 4.32,
+   "social_media_hours": 2.33,
+   "exercise_hours_per_week": 5.05,
+   "gpa": 3.63,
+   "stress_level": 5.25,
+   "anxiety_score": 5.21
+  },
+  "TP": {
+   "avg_sleep_hours": 7.02,
+   "screen_time_hours": 7.4,
+   "social_media_hours": 4.06,
+   "exercise_hours_per_week": 2.85,
+   "gpa": 3.05,
+   "stress_level": 8.18,
+   "anxiety_score": 8.06
+  }
+ },
+ "error_n": {
+  "TP": 440,
+  "TN": 141,
+  "FP": 99,
+  "FN": 70
+ },
+ "fn_stres": {
+  "7": 47,
+  "8": 19,
+  "9": 3,
+  "10": 1
+ },
+ "fp_stres": {
+  "4": 4,
+  "5": 27,
+  "6": 68
+ },
+ "stres_ge7_tn_fp": {
+  "tn_stres_mean": 5.24822695035461,
+  "fp_stres_mean": 5.646464646464646,
+  "tp_stres_mean": 8.184090909090909,
+  "fn_stres_mean": 7.4
+ },
+ "importance": [
+  {
+   "atribut": "gpa",
+   "mean": 0.0838,
+   "std": 0.012
+  },
+  {
+   "atribut": "screen_time_hours",
+   "mean": 0.0797,
+   "std": 0.0121
+  },
+  {
+   "atribut": "exercise_hours_per_week",
+   "mean": 0.0537,
+   "std": 0.0082
+  },
+  {
+   "atribut": "avg_sleep_hours",
+   "mean": 0.0191,
+   "std": 0.0046
+  },
+  {
+   "atribut": "social_media_hours",
+   "mean": 0.0067,
+   "std": 0.0024
+  },
+  {
+   "atribut": "education_level",
+   "mean": 0.0015,
+   "std": 0.0009
+  },
+  {
+   "atribut": "caffeine_drinks_per_day",
+   "mean": 0.0007,
+   "std": 0.0007
+  },
+  {
+   "atribut": "uses_sleep_app",
+   "mean": 0.0001,
+   "std": 0.0002
+  },
+  {
+   "atribut": "study_hours_per_day",
+   "mean": -0.0001,
+   "std": 0.0008
+  },
+  {
+   "atribut": "age",
+   "mean": -0.0002,
+   "std": 0.0008
+  }
+ ],
+ "kelompok_gender": {
+  "Female": {
+   "n": 349,
+   "burnout": 234,
+   "recall": 0.8504273504273504,
+   "precision": 0.8189300411522634
+  },
+  "Male": {
+   "n": 370,
+   "burnout": 256,
+   "recall": 0.87890625,
+   "precision": 0.8122743682310469
+  },
+  "Non-binary": {
+   "n": 22,
+   "burnout": 15,
+   "recall": 0.7333333333333333,
+   "precision": 0.8461538461538461
+  },
+  "Prefer not to say": {
+   "n": 9,
+   "burnout": 5,
+   "recall": 1.0,
+   "precision": 0.8333333333333334
+  }
+ },
+ "kelompok_pendidikan": {
+  "Graduate": {
+   "n": 124,
+   "burnout": 78,
+   "recall": 0.8846153846153846,
+   "precision": 0.7931034482758621
+  },
+  "High School": {
+   "n": 208,
+   "burnout": 142,
+   "recall": 0.8450704225352113,
+   "precision": 0.821917808219178
+  },
+  "Undergraduate": {
+   "n": 418,
+   "burnout": 290,
+   "recall": 0.8655172413793103,
+   "precision": 0.8202614379084967
+  }
+ },
+ "tingkat_risiko": {
+  "cut_tinggi": 0.85,
+  "cut_rendah": 0.55,
+  "Tinggi": {
+   "jumlah": 300,
+   "burnout": 275,
+   "persen": 91.7
+  },
+  "Sedang": {
+   "jumlah": 239,
+   "burnout": 165,
+   "persen": 69.0
+  },
+  "Rendah": {
+   "jumlah": 211,
+   "burnout": 70,
+   "persen": 33.2
+  }
+ },
+ "gain": {
+  "10": {
+   "jangkau_persen": 14.313725490196077,
+   "n_ditemui": 75
+  },
+  "20": {
+   "jangkau_persen": 28.627450980392155,
+   "n_ditemui": 150
+  },
+  "30": {
+   "jangkau_persen": 41.17647058823529,
+   "n_ditemui": 225
+  },
+  "40": {
+   "jangkau_persen": 53.92156862745098,
+   "n_ditemui": 300
+  },
+  "50": {
+   "jangkau_persen": 66.07843137254902,
+   "n_ditemui": 375
+  }
+ },
+ "contoh_kasus": {
+  "usia": 23,
+  "pendidikan": "Graduate",
+  "prob": 0.9374083309326631,
+  "tidur": 7.1,
+  "layar": 7.0,
+  "sosmed": 1.7,
+  "olahraga": 0.0,
+  "gpa": 3.28,
+  "stres": 8,
+  "rata2": {
+   "avg_sleep_hours": 7.41,
+   "screen_time_hours": 6.49,
+   "social_media_hours": 3.57,
+   "exercise_hours_per_week": 3.56,
+   "gpa": 3.25
+  },
+  "kontribusi": {
+   "exercise_hours_per_week": 0.9958261638078642,
+   "social_media_hours": 0.277576487972557,
+   "screen_time_hours": 0.20445125583404214,
+   "avg_sleep_hours": 0.13059926707021527
+  }
+ }
+}
